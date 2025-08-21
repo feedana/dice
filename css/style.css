@@ -1,0 +1,126 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f5f5;
+  font-family: sans-serif;
+}
+
+.dice-container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 30px;
+}
+
+.dice {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 2px solid black;
+  border-radius: 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  padding: 10px;
+}
+
+.dice span {
+  width: 20px;
+  height: 20px;
+  background: black;
+  border-radius: 50%;
+  justify-self: center;
+  align-self: center;
+}
+
+/* Dice face positions */
+.one span {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.two span:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+.two span:nth-child(2) {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+.three span:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+.three span:nth-child(2) {
+  grid-column: 2;
+  grid-row: 2;
+}
+.three span:nth-child(3) {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+.four span:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+.four span:nth-child(2) {
+  grid-column: 3;
+  grid-row: 1;
+}
+.four span:nth-child(3) {
+  grid-column: 1;
+  grid-row: 3;
+}
+.four span:nth-child(4) {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+.five span:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+.five span:nth-child(2) {
+  grid-column: 3;
+  grid-row: 1;
+}
+.five span:nth-child(3) {
+  grid-column: 2;
+  grid-row: 2;
+}
+.five span:nth-child(4) {
+  grid-column: 1;
+  grid-row: 3;
+}
+.five span:nth-child(5) {
+  grid-column: 3;
+  grid-row: 3;
+}
+
+.six span:nth-child(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+.six span:nth-child(2) {
+  grid-column: 3;
+  grid-row: 1;
+}
+.six span:nth-child(3) {
+  grid-column: 1;
+  grid-row: 2;
+}
+.six span:nth-child(4) {
+  grid-column: 3;
+  grid-row: 2;
+}
+.six span:nth-child(5) {
+  grid-column: 1;
+  grid-row: 3;
+}
+.six span:nth-child(6) {
+  grid-column: 3;
+  grid-row: 3;
+}
