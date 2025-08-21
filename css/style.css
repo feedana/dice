@@ -14,16 +14,27 @@ body {
 }
 
 .dice {
-  width: 100px;
-  height: 100px;
+  aspect-ratio: 1 / 1;
   background: white;
   border: 2px solid black;
-  border-radius: 15px;
+  border-radius: 15%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(3, 1fr);
-  padding: 10px;
+  padding: 10%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer; 
 }
+
+.dice:hover {
+  transform: scale(1.1); 
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.dice:active {
+  transform: scale(1.05); /* slightly smaller when clicked */
+}
+
 
 .dice span {
   width: 20px;
